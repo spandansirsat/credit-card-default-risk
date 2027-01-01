@@ -154,4 +154,7 @@ project development.
 I executed the project workflows, reviewed the results and
 validated the outputs.
 
-**Publication/submission:** confirm the original PRD, permission to share data and artefacts, dashboard interaction checks and the genuine commit/release requirements before claiming completion.
+## Version Control Limitation
+
+Git was initialized near project completion, so the required
+four-week commit history is unavailable.
