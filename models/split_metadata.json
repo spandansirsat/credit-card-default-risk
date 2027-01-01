@@ -1,0 +1,13 @@
+{
+    "random_state": 42,
+    "method": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "source_sha256": "75ad00f5eca1f8d1670c74dbd1eba06d60900a1791fffb37f5cd79c2b8bf42e7",
+    "test_fold": 0,
+    "validation_fold": 1,
+    "training_folds": [
+        2,
+        3,
+        4
+    ]
+}
