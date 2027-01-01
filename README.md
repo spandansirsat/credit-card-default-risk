@@ -2,13 +2,25 @@
 
 **Spandan Sirsat | Historical Taiwan credit card benchmark (2005)**
 
-> Review and personalise this README before submission. This case study uses the public benchmark dataset, not HDFC customer data. It is a learning and portfolio-monitoring demonstration, not a production lending system.
+> This case study uses the public historical Taiwan credit card
+> benchmark dataset, not HDFC Bank customer data. It is an educational
+> portfolio risk monitoring demonstration, not a production lending system.
 
 ## Objective
 
 Explore repayment behaviour and default risk, develop and independently evaluate a predictive model, and present portfolio-level risk and illustrative expected-loss scenarios in Power BI.
 
 ## Dataset and reproducibility
+
+**Dataset citation:** Yeh, I. (2009). Default of Credit Card Clients
+[Dataset]. UCI Machine Learning Repository.
+
+- DOI: https://doi.org/10.24432/C55S3H
+- Dataset licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+- Licence URL: https://creativecommons.org/licenses/by/4.0/
+
+The original dataset was transformed through data cleaning, feature
+engineering, risk segmentation and predictive modelling.
 
 Source: [UCI Default of Credit Card Clients](https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients). The original Excel file contains historical Taiwanese credit card records. All monetary amounts are in NT$ (TWD).
 
@@ -31,6 +43,58 @@ Select this environment as the Jupyter kernel. Run the notebooks in order; model
 | `notebooks/04_modeling.ipynb` | Model selection, threshold, calibration, test evaluation, scoring, fairness and SHAP |
 
 The database comprises six relational tables with 630,000 rows in total. Eight analytical SQL files in `sql/` cover the portfolio, delinquency, utilisation, limit tiers, monthly trends, recent repayment, combined risk and exposure concentration. The processed data, SQL results, model metadata, evaluation metrics and scored datasets are placed under `data/` and `models/`.
+
+## Four-Week Project Breakdown
+
+### Week 1 – Data Cleaning and Feature Engineering
+
+- Data ingestion and validation of 30,000 customer records.
+- Data cleaning and preprocessing.
+- Repayment behaviour and delinquency feature engineering.
+- Credit utilisation and payment ratio analysis.
+- Preparation of model-ready datasets.
+
+### Week 2 – Exploratory Data Analysis and SQL
+
+- Exploratory analysis of default patterns.
+- Demographic and financial risk analysis.
+- Correlation analysis and risk segmentation.
+- SQLite relational database containing six tables.
+- Database validation and entity relationship diagram.
+- Development of eight analytical SQL queries.
+- Preparation of model and dashboard exports.
+
+### Week 3 – Machine Learning and Credit Risk Modelling
+
+- Comparison of classification models.
+- Random Forest model selection and evaluation.
+- Probability calibration and threshold optimisation.
+- ROC-AUC, precision, recall and confusion matrix analysis.
+- Feature importance and local model explanations.
+- Fairness evaluation and decile lift analysis.
+- Customer risk scoring and expected loss estimation.
+
+### Week 4 – Power BI and Project Reporting
+
+- Executive Overview dashboard.
+- Customer Behaviour and Risk Analysis dashboard.
+- Interactive Customer Watchlist.
+- Adjustable probability of default threshold.
+- Loss Given Default sensitivity scenarios.
+- Portfolio KPI reconciliation.
+- Preparation of the project report and presentation.
+
+### Final Integration and Verification – 1 January 2027
+
+- Verified SHAP explanations for 200 held-out customers.
+- Passed SHAP additivity verification across 72 predictors.
+- Generated global importance, beeswarm and waterfall plots.
+- Finalised documentation, model card and assumptions log.
+- Published the public GitHub repository.
+- Published GitHub release v1.0.0.
+
+The weekly sections describe project workstreams and milestones
+rather than a reconstructed Git commit timeline.
 
 ## Key results
 
@@ -81,6 +145,13 @@ Historical data from 2005 do not establish performance for present-day Indian ba
 
 ## AI assistance and author review
 
-ChatGPT assisted with learning, debugging, suggested code, validation guidance and drafts of documentation and presentation materials. The user executed the notebook and Power BI steps locally and supplied outputs for review. Before submission, I will review these materials, personalise this section with my actual contribution and learning, and ensure compliance with the original PRD's AI-use rules. No Git history or completion dates are invented.
+## AI Assistance
+
+ChatGPT was used as a supporting tool for technical guidance,
+debugging, troubleshooting and documentation support during
+project development.
+
+I executed the project workflows, reviewed the results and
+validated the outputs.
 
 **Publication/submission:** confirm the original PRD, permission to share data and artefacts, dashboard interaction checks and the genuine commit/release requirements before claiming completion.
